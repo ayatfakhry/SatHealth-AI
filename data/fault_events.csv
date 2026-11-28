@@ -1,0 +1,4 @@
+subsystem,channel,fault_type,start_idx,duration,magnitude,severity
+power,power_consumption,spike,883,81,75.7894,critical
+propulsion,tank_pressure,drift,1050,147,60.6684,degraded
+payload,data_quality,spike,293,130,12.416,critical

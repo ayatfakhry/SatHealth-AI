@@ -1,0 +1,54 @@
+================================================================================
+  SatHealth AI — System Health Report
+  Generated: 2026-11-28 09:50:44
+================================================================================
+
+ALERT STATISTICS
+----------------------------------------
+  CRITICAL  :    6
+  WARNING   :    6
+  CAUTION   :   36
+  INFO      :    0
+
+ALERTS BY SUBSYSTEM
+----------------------------------------
+  adcs             | CAUTION  |   6 alerts
+  adcs             | CRITICAL |   1 alerts
+  adcs             | WARNING  |   1 alerts
+  communication    | CAUTION  |   6 alerts
+  communication    | CRITICAL |   1 alerts
+  communication    | WARNING  |   1 alerts
+  payload          | CAUTION  |   6 alerts
+  payload          | CRITICAL |   1 alerts
+  payload          | WARNING  |   1 alerts
+  power            | CAUTION  |   6 alerts
+  power            | CRITICAL |   1 alerts
+  power            | WARNING  |   1 alerts
+  propulsion       | CAUTION  |   6 alerts
+  propulsion       | CRITICAL |   1 alerts
+  propulsion       | WARNING  |   1 alerts
+  thermal          | CAUTION  |   6 alerts
+  thermal          | CRITICAL |   1 alerts
+  thermal          | WARNING  |   1 alerts
+
+RECENT CRITICAL ALERTS
+----------------------------------------
+  [2024-01-01 04:10:00] CRITICAL | power          | Score= 49.0 | AnomalyScore=0.963 | FailProb=0.095 | ⛔ CRITICAL FAULT — POWER subsystem requires IMMEDIATE attention. Health score: 49.0/100. Failure probability: 9.5%. Trigger: anomaly_score=0.963.
+  [2024-01-01 04:10:00] CRITICAL | thermal        | Score= 49.0 | AnomalyScore=0.963 | FailProb=0.095 | ⛔ CRITICAL FAULT — THERMAL subsystem requires IMMEDIATE attention. Health score: 49.0/100. Failure probability: 9.5%. Trigger: anomaly_score=0.963.
+  [2024-01-01 04:10:00] CRITICAL | adcs           | Score= 49.0 | AnomalyScore=0.963 | FailProb=0.095 | ⛔ CRITICAL FAULT — ADCS subsystem requires IMMEDIATE attention. Health score: 49.0/100. Failure probability: 9.5%. Trigger: anomaly_score=0.963.
+  [2024-01-01 04:10:00] CRITICAL | communication  | Score= 49.0 | AnomalyScore=0.963 | FailProb=0.095 | ⛔ CRITICAL FAULT — COMMUNICATION subsystem requires IMMEDIATE attention. Health score: 49.0/100. Failure probability: 9.5%. Trigger: anomaly_score=0.963.
+  [2024-01-01 04:10:00] CRITICAL | payload        | Score= 49.0 | AnomalyScore=0.963 | FailProb=0.095 | ⛔ CRITICAL FAULT — PAYLOAD subsystem requires IMMEDIATE attention. Health score: 49.0/100. Failure probability: 9.5%. Trigger: anomaly_score=0.963.
+  [2024-01-01 04:10:00] CRITICAL | propulsion     | Score= 49.0 | AnomalyScore=0.963 | FailProb=0.095 | ⛔ CRITICAL FAULT — PROPULSION subsystem requires IMMEDIATE attention. Health score: 49.0/100. Failure probability: 9.5%. Trigger: anomaly_score=0.963.
+
+RECENT WARNINGS
+----------------------------------------
+  [2024-01-01 04:10:30] WARNING  | power          | Score= 58.0 | AnomalyScore=0.676 | FailProb=0.076 | ⚠️  WARNING — Power showing significant degradation. Health score: 58.0/100. Failure probability: 7.6%. Trigger: health_score=58.0 < 60.
+  [2024-01-01 04:10:30] WARNING  | thermal        | Score= 58.0 | AnomalyScore=0.676 | FailProb=0.076 | ⚠️  WARNING — Thermal showing significant degradation. Health score: 58.0/100. Failure probability: 7.6%. Trigger: health_score=58.0 < 60.
+  [2024-01-01 04:10:30] WARNING  | adcs           | Score= 58.0 | AnomalyScore=0.676 | FailProb=0.076 | ⚠️  WARNING — Adcs showing significant degradation. Health score: 58.0/100. Failure probability: 7.6%. Trigger: health_score=58.0 < 60.
+  [2024-01-01 04:10:30] WARNING  | communication  | Score= 58.0 | AnomalyScore=0.676 | FailProb=0.076 | ⚠️  WARNING — Communication showing significant degradation. Health score: 58.0/100. Failure probability: 7.6%. Trigger: health_score=58.0 < 60.
+  [2024-01-01 04:10:30] WARNING  | payload        | Score= 58.0 | AnomalyScore=0.676 | FailProb=0.076 | ⚠️  WARNING — Payload showing significant degradation. Health score: 58.0/100. Failure probability: 7.6%. Trigger: health_score=58.0 < 60.
+  [2024-01-01 04:10:30] WARNING  | propulsion     | Score= 58.0 | AnomalyScore=0.676 | FailProb=0.076 | ⚠️  WARNING — Propulsion showing significant degradation. Health score: 58.0/100. Failure probability: 7.6%. Trigger: health_score=58.0 < 60.
+
+================================================================================
+  END OF REPORT
+================================================================================
